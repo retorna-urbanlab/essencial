@@ -1,4 +1,1 @@
-RETORNA ESSENCIAL V3.3.1 experimental
-DCA FINBRA 2025 I-C, I-D, I-E. Dados ausentes não são zero. Testar localmente antes de publicar.
-
-Ajuste exclusivo de responsividade dos cartões financeiros: duas colunas em telas largas, uma em telas estreitas. Cache atualizado; dados e cálculos preservados.
+V3.3.2 experimental — conferência DCA/RREO 2025. Valores originais preservados. Testar localmente antes de publicar.

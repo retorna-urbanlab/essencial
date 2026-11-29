@@ -1,1 +1,4 @@
-RETORNA ESSENCIAL V3.2.3 experimental. Mapa sem destaque laranja permanente; vínculo regional pendente preservado na descrição. SINISA 2025 referência 2024. Testar antes de publicar.
+RETORNA ESSENCIAL V3.3.1 experimental
+DCA FINBRA 2025 I-C, I-D, I-E. Dados ausentes não são zero. Testar localmente antes de publicar.
+
+Ajuste exclusivo de responsividade dos cartões financeiros: duas colunas em telas largas, uma em telas estreitas. Cache atualizado; dados e cálculos preservados.

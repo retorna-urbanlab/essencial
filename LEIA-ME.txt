@@ -1,1 +1,1 @@
-V3.3.2 experimental — conferência DCA/RREO 2025. Valores originais preservados. Testar localmente antes de publicar.
+V3.4 experimental — leitura essencial, cartões responsivos e detalhes expansíveis. Bases e cálculos da V3.3.2 preservados. Testar localmente antes de publicar. Mapa externo pode exigir conexão.

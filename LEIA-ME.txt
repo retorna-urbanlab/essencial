@@ -1,2 +1,1 @@
-RETORNA ESSENCIAL V3.0.1 experimental
-Etapa 30.1: nome do município junto ao cursor no mapa estadual e regional. Toque e teclado preservados. Base V2.9 sem alteração de dados. Testar localmente antes de publicar.
+V3.1 experimental. Base IBGE Cidades e Estados enviada pelo usuário. Anos divergentes sinalizados. Indicadores ausentes não estimados. Testar localmente antes de publicar. Mapas externos dependem de internet.

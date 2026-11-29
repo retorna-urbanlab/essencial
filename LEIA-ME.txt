@@ -1,3 +1,1 @@
-RETORNA V2.7 experimental. Dois municípios cadastrados. Região é recorte de teste, não região oficial. Filtros de porte propostos, Censo 2022. Finanças e coberturas não agregadas por falta de comparabilidade. Testar localmente antes de publicar.
-
-Primavera: saneamento preliminar, sem validação primária. Simulador usa cobertura percentual informada, não presume população urbana igual à atendida. Mapa externo depende de internet.
+V2.8.3 experimental — base territorial separada dos indicadores. Testar região II, região V e estado. Simulações conjuntas identificadas pelo conjunto territorial; novos conjuntos usam valores iniciais. Não publicar antes dos testes.

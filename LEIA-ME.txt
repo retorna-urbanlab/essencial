@@ -1,3 +1,1 @@
-RETORNA ESSENCIAL V2.4 — candidato a teste local
-Preserva identidade, manifesto e cinco abas. Indicadores históricos mantidos com ressalvas; nenhuma nova cifra não confirmada foi incorporada. Simulações persistem no armazenamento local do navegador quando disponível. Mapas externos dependem de conexão.
-Para testar: extraia os seis arquivos, abra index.html. Para testar PWA/offline, execute servidor local HTTP em localhost. Não publique antes de validar.
+RETORNA V2.6 experimental. Dois municípios cadastrados. Região é recorte de teste, não região oficial. Filtros de porte propostos, Censo 2022. Finanças e coberturas não agregadas por falta de comparabilidade. Testar localmente antes de publicar.

@@ -1,1 +1,1 @@
-V3.1 experimental. Base IBGE Cidades e Estados enviada pelo usuário. Anos divergentes sinalizados. Indicadores ausentes não estimados. Testar localmente antes de publicar. Mapas externos dependem de internet.
+RETORNA ESSENCIAL V3.2.3 experimental. Mapa sem destaque laranja permanente; vínculo regional pendente preservado na descrição. SINISA 2025 referência 2024. Testar antes de publicar.

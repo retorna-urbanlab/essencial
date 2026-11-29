@@ -1,1 +1,2 @@
-V2.8.3 experimental — base territorial separada dos indicadores. Testar região II, região V e estado. Simulações conjuntas identificadas pelo conjunto territorial; novos conjuntos usam valores iniciais. Não publicar antes dos testes.
+RETORNA ESSENCIAL V2.9 experimental
+População estimada IBGE 1/7/2025: 142 municípios, integração por código IBGE. Indicadores setoriais e seleção municipal detalhada permanecem nos dois pilotos. Vínculo regional pendente preservado. Testar desktop e PWA offline antes de homologar.

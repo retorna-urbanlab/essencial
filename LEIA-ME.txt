@@ -1,3 +1,3 @@
-RETORNA | ESSENCIAL V4.0 experimental — 30/11/2026
-Consolidação financeira 2025 — Mato Grosso.
-Extraia os seis arquivos na pasta 22. Abra index.html para teste local. Publique os seis arquivos na raiz do GitHub. Valide online e offline após a implantação.
+RETORNA | URBAN LAB — ESSENCIAL V4.1
+Simplificação visual. Base financeira V4.0 preservada.
+Extraia os seis arquivos na pasta 23. Abra index.html para teste local. Publique os seis arquivos juntos no GitHub Pages. Valide online e offline.
